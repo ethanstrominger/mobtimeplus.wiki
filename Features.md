@@ -1,7 +1,6 @@
 To Do:
 * Set volume of sound on Client Settings tab
 * Persist client preferences in browser local storage 
-* Remove Overview
 * Move time option to main page
 * Copy goals to main page with option of displaying or hiding - display on the right
   * Provide option for displaying below (don't do it automatically as scrolling would be okay)
@@ -14,6 +13,8 @@ To Do:
 Completed:
 * Make the mob tab the main tab
 * Default sound button to on
+* Remove Overview
+
 
 
 Dropped:
