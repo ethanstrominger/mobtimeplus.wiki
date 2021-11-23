@@ -1,12 +1,20 @@
-* Make the mob tab the main tab
-* ?? Move sound button to main page
-* Default sound button to on
+To Do:
 * Set volume of sound on Client Settings tab
 * Persist client preferences in browser local storage 
 * Remove Overview
 * Move time option to main page
-* ?? Move Enable Notifications option to main page
-* Maybe move goals to main page
+* Copy goals to main page with option of displaying or hiding - display on the right
+  * Provide option for displaying below (don't do it automatically as scrolling would be okay)
+* V2: Persist mobsters automatically in cache, provide option to retrieve based on custom route selected for mobtime
+
 * Create vscode plugin
   * Include time not in vscode towards time elapsed
   * Get it to work in gitpod vscode extension
+
+Completed:
+* Make the mob tab the main tab
+* Default sound button to on
+
+
+Dropped:
+* Move sound button to Mob page
