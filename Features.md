@@ -16,3 +16,24 @@ Completed:
 * Make the mob tab the main tab
 * Default sound button to on
 * Remove Overview
+
+Overview of UI Changes/Notes:
+
+Header
+* Mute/Unmute
+* Notification On/Off
+* Set the duration
+
+Goals
+* Existing (no changes)
+
+Roles
+* Similar to Goals tab (commas for adding multiple roles)
+* Clarify what order does
+
+Mob 
+* Add Goals
+
+Improve where the controls are (not to the right, for example Edit)
+
+Other consolidation, names of tabs
