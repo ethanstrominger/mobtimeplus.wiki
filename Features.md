@@ -21,6 +21,7 @@ Off Session Work:
 * Figure out permissions for workspace
 * Add about and deploy pages in wiki (Ethan)
 * Clean up this page (Ethan)
+* Get rid of branches except two working on (Ethan)
 
 Completed:
 * Make the mob tab the main tab
