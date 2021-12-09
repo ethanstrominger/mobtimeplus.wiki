@@ -14,8 +14,3 @@ Completed:
 * Make the mob tab the main tab
 * Default sound button to on
 * Remove Overview
-
-
-
-Dropped:
-* Move sound button to Mob page
