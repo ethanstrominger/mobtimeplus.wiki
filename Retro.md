@@ -1,5 +1,7 @@
 12/9/2021: 
+
 Retro 2
+
 Joel:
 * Feel: Hopeful
 * Liked: Componentizing and refactoring, excluded commit, change time to 10, put on separate list, good percent coding
