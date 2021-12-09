@@ -1,5 +1,9 @@
 To Do:
-* Add alarm sound icon to header area to always be visible and able to toggle on/off
+* WIP: Add alarm sound icon to header area to always be visible and able to toggle on/off
+  * Successfully moved toggle checkbox sound from timer settings tab to the header.
+  * Fix what we broke. If we do a compare we will see what we changed.  We created a toggleSound.js.  Previous commit worked.
+* Rename timer.js/html to something like app.js/app.html
+* Refactor to make UI code more compact and readable by using components and fewer lines
 * Add browser notifications icon to header area to always be visible and able to toggle on/off
 * Set volume of sound on Client Settings tab
 * Persist client preferences in browser local storage 
@@ -14,6 +18,7 @@ To Do:
 
 Off Session Work:
 * .gitpod.yml (Ethan)
+* Figure out permissions for workspace
 * Add about and deploy pages in wiki (Ethan)
 * Clean up this page (Ethan)
 
