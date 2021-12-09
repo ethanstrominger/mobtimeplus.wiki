@@ -12,6 +12,11 @@ To Do:
   * Include time not in vscode towards time elapsed
   * Get it to work in gitpod vscode extension
 
+Off Session Work:
+* .gitpod.yml (Ethan)
+* Add about and deploy pages in wiki (Ethan)
+* Clean up this page (Ethan)
+
 Completed:
 * Make the mob tab the main tab
 * Default sound button to on
