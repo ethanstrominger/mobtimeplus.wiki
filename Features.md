@@ -1,4 +1,6 @@
 To Do:
+* Add alarm sound icon to header area to always be visible and able to toggle on/off
+* Add browser notifications icon to header area to always be visible and able to toggle on/off
 * Set volume of sound on Client Settings tab
 * Persist client preferences in browser local storage 
 * Move time option to main page
