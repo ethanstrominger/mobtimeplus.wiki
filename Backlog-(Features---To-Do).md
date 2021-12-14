@@ -3,6 +3,8 @@ To Do:
   * Successfully moved toggle checkbox sound from timer settings tab to the header.
   * Fix what we broke. If we do a compare we will see what we changed.  We created a toggleSound.js.  Previous commit worked.
 * Deploy publicly (so can use while coding without stopping timer in the middle while we're working & so can use at other meetups)
+  * Quick fix: Create a separate branch in Git and a separate workspace in Gitpod (so can dev on one and run the other)
+  * Long term: deploy somewhere
 * **(Maybe: Use Nodemon)**
 * Rename timer.js/html to something like app.js/app.html
 * Refactor to make UI code more compact and readable by using components and fewer lines
