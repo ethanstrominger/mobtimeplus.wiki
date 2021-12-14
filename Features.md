@@ -2,6 +2,7 @@ To Do:
 * WIP: Add alarm sound icon to header area to always be visible and able to toggle on/off
   * Successfully moved toggle checkbox sound from timer settings tab to the header.
   * Fix what we broke. If we do a compare we will see what we changed.  We created a toggleSound.js.  Previous commit worked.
+* Deploy publicly (so can use while coding without stopping timer in the middle while we're working & so can use at other meetups)
 * Rename timer.js/html to something like app.js/app.html
 * Refactor to make UI code more compact and readable by using components and fewer lines
 * Add browser notifications icon to header area to always be visible and able to toggle on/off
