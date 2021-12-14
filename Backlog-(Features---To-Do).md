@@ -1,3 +1,6 @@
+JOEL: Move this document into: https://docs.google.com/document/d/1x7Q7gj5T2reQHIb8eQARVer2ygMMT3j9ifAESlMUuVI/edit (and consolidate)
+---
+
 # Each time:
 ## Start
   * Do pull again https://tan-barracuda-x6bvy6pi.ws-us23.gitpod.io/ (Joel's) for a stable mob timer to use when pairing
