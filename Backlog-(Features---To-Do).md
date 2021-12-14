@@ -1,4 +1,12 @@
-To Do:
+# Each time:
+## Start
+  * Do pull again https://tan-barracuda-x6bvy6pi.ws-us23.gitpod.io/ (Joel's) for a stable mob timer to use when pairing
+  * Use timer https://1234-tan-barracuda-x6bvy6pi.ws-us23.gitpod.io/arrested-egg
+  * Open Ethan's shared gitpod workspace (for dev)
+## End
+  * Note branch and where we left off at top of To Do
+--------------------------------
+# To Do:
 * WIP: Add alarm sound icon to header area to always be visible and able to toggle on/off
   * Successfully moved toggle checkbox sound from timer settings tab to the header.
   * Fix what we broke. If we do a compare we will see what we changed.  We created a toggleSound.js.  Previous commit worked.
