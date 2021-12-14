@@ -1,16 +1,26 @@
+Longstanding Issues (MOVE THIS TO TO-DO):
+* Issue: It takes a while to remember what we did last time.
+  * Potential Solution: Longer sessions and not as many (to improve flow/efficient start up)? Possibly 2 hrs. in AM and 2 in PM some days.
+---
+
+Retrospectives by Date:
+
 12/14/2021:
 
 Retro 1
 
 Ethan:
-* Feel: 
-* Liked: 
-* Improve: 
+* Observations: It took a while to remember what we did last time and get dev environment ready to use again.
+* Feel: Engaged
+* Liked: Notes from last time. Separate branch for broken stuff. Making progress. Learning.
+* Improve: Longer sessions and not as many (to improve flow/efficient start up)?
 
 Joel:
 * Feel: 
 * Liked: 
 * Improve: 
+
+---
 
 12/9/2021: 
 
@@ -37,6 +47,7 @@ Joel:
 * Feel: Good 
 * Liked: Using mobtimer and TTS agenda
 * Improve: None yet
+---
 
 Template:
 * Feel: 
