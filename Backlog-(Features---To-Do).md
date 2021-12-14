@@ -7,13 +7,12 @@
   * Note branch and where we left off at top of To Do
 --------------------------------
 # To Do:
-* WIP: Add alarm sound icon to header area to always be visible and able to toggle on/off
-  * Successfully moved toggle checkbox sound from timer settings tab to the header.
-  * Fix what we broke. If we do a compare we will see what we changed.  We created a toggleSound.js.  Previous commit worked.
 * Deploy publicly (so can use while coding without stopping timer in the middle while we're working & so can use at other meetups)
   * Quick fix: Create a separate branch in Git and a separate workspace in Gitpod (so can dev on one and run the other) - for example, currently can use: https://1234-tan-barracuda-x6bvy6pi.ws-us23.gitpod.io/arrested-egg 
   * Long term: deploy somewhere
 * **(Maybe: Use Nodemon)**
+* Change Sound toggle to an icon
+* Move Notification checkbox to header
 * Rename timer.js/html to something like app.js/app.html
 * Refactor to make UI code more compact and readable by using components and fewer lines
 * Add browser notifications icon to header area to always be visible and able to toggle on/off
@@ -28,19 +27,22 @@
   * Include time not in vscode towards time elapsed
   * Get it to work in gitpod vscode extension
 
-Off Session Work:
+# Off Session Work:
 * .gitpod.yml (Ethan)
 * Figure out permissions for workspace
 * Add about and deploy pages in wiki (Ethan)
 * Clean up this page (Ethan)
 * Get rid of branches except two working on (Ethan)
 
-Completed:
+# Completed:
 * Make the mob tab the main tab
 * Default sound button to on
 * Remove Overview
+* Moved Enable Sound checkbox to header
+* Refactor
+  * Componentize Sound toggle
 
-Overview of UI Changes/Notes:
+# Overview of UI Changes/Notes:
 
 Header
 * Mute/Unmute
