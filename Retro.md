@@ -12,13 +12,13 @@ Retro 1
 Ethan:
 * Observations: It took a while to remember what we did last time and get dev environment ready to use again.
 * Feel: Engaged
-* Liked: Notes from last time. Separate branch for broken stuff. Making progress. Learning.
+* Liked: Notes from last time. Separate branch for broken stuff. Making progress. Learning. Sharing Gitpod workspace.
 * Improve: Longer sessions and not as many (to improve flow/efficient start up)?
 
 Joel:
-* Feel: 
-* Liked: 
-* Improve: 
+* Feel: Engaged
+* Liked: Same as Ethan's above, plus: Using different port so both of us could run the same Gitpod workspace. Keeping the old code until the new code works (always easy to get back to green - and can see something that works).
+* Improve: Make note of what branch we're on at end of session.
 
 ---
 
