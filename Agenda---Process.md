@@ -1,16 +1,23 @@
-JOEL: Move this document into: https://docs.google.com/document/d/1x7Q7gj5T2reQHIb8eQARVer2ygMMT3j9ifAESlMUuVI/edit (and consolidate)
----
-
 # Each time:
-## Start
-  * Do pull again https://tan-barracuda-x6bvy6pi.ws-us23.gitpod.io/ (Joel's) for a stable mob timer to use when pairing
-  * Use timer https://1234-tan-barracuda-x6bvy6pi.ws-us23.gitpod.io/arrested-egg
-  * Open Ethan's shared gitpod workspace (for dev)
-## End
-  * Note branch and where we left off at top of To Do
+
+## At Start of Session
+
+* Joel: Open Stable Deployment Timer to Use When Pairing/Mobbing:
+  * Pull main (latest stable version) using this gitpod workspace: https://tan-barracuda-x6bvy6pi.ws-us23.gitpod.io/ (Joel's) for a stable mob timer to use when pairing
+  * yarn launch
+  * Use timer: https://1234-tan-barracuda-x6bvy6pi.ws-us23.gitpod.io/arrested-egg
+* Ethan: Prepare Development Gitpod Workspace: 
+  * Open Ethan's shared gitpod workspace (https://salmon-heron-pnacfcji.ws-us23.gitpod.io/)
+
+## At End of Session
+
+* Note branch and where we left off at top of To Do
+
 --------------------------------
+
+JOEL: Move below into: https://docs.google.com/document/d/1x7Q7gj5T2reQHIb8eQARVer2ygMMT3j9ifAESlMUuVI/edit (and consolidate)
 # To Do:
-* Deploy publicly (so can use while coding without stopping timer in the middle while we're working & so can use at other meetups)
+* Improve how deploy publicly (so can use while coding without stopping timer in the middle while we're working & so can use at other meetups)
   * Quick fix: Create a separate branch in Git and a separate workspace in Gitpod (so can dev on one and run the other) - for example, currently can use: https://1234-tan-barracuda-x6bvy6pi.ws-us23.gitpod.io/arrested-egg 
   * Long term: deploy somewhere
 * Move time duration to header
