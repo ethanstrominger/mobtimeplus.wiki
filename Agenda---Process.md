@@ -16,21 +16,6 @@
 --------------------------------
 
 JOEL: Move below into: https://docs.google.com/document/d/1x7Q7gj5T2reQHIb8eQARVer2ygMMT3j9ifAESlMUuVI/edit (and consolidate)
-# To Do:
-
-# Off Session Work:
-* .gitpod.yml (Ethan)
-* Add about and deploy pages in wiki (Ethan)
-* Get rid of branches except two working on (Ethan)
-* Consolidate https://docs.google.com/document/d/1x7Q7gj5T2reQHIb8eQARVer2ygMMT3j9ifAESlMUuVI/edit (Joel)
-
-# Completed:
-* Make the mob tab the main tab
-* Default sound button to on
-* Remove Overview
-* Moved Enable Sound checkbox to header
-* Refactor
-  * Componentize Sound toggle
 
 # Overview of UI Changes/Notes:
 
