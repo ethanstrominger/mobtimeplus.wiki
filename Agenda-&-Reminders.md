@@ -7,6 +7,6 @@
 * **Ethan**: Prepare Development Gitpod Workspace: 
   * Open Ethan's shared gitpod workspace (https://salmon-heron-pnacfcji.ws-us23.gitpod.io/)
 
-* At End of Session
+# At End of Session
 
 * Note branch and where we left off at top of To Do
