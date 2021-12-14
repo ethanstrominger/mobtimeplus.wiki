@@ -12,28 +12,3 @@
 ## At End of Session
 
 * Note branch and where we left off at top of To Do
-
---------------------------------
-
-JOEL: Move below into: https://docs.google.com/document/d/1x7Q7gj5T2reQHIb8eQARVer2ygMMT3j9ifAESlMUuVI/edit (and consolidate)
-
-# Overview of UI Changes/Notes:
-
-Header
-* Mute/Unmute
-* Notification On/Off
-* Set the duration
-
-Goals
-* Existing (no changes)
-
-Roles
-* Similar to Goals tab (commas for adding multiple roles)
-* Clarify what order does
-
-Mob 
-* Add Goals
-
-Improve where the controls are (not to the right, for example Edit)
-
-Other consolidation, names of tabs
