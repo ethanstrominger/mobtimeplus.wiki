@@ -1,3 +1,17 @@
+12/14/2021:
+
+Retro 1
+
+Ethan:
+* Feel: 
+* Liked: 
+* Improve: 
+
+Joel:
+* Feel: 
+* Liked: 
+* Improve: 
+
 12/9/2021: 
 
 Retro 2
@@ -23,3 +37,9 @@ Joel:
 * Feel: Good 
 * Liked: Using mobtimer and TTS agenda
 * Improve: None yet
+
+Template:
+* Feel: 
+* Liked: 
+* Improve: 
+
