@@ -10,8 +10,8 @@
   * Use timer: https://3000-tan-barracuda-x6bvy6pi.ws-us23.gitpod.io/arrested-egg
 * **Joel**:   
   * Open Ethan's shared gitpod workspace (only after he's opened it): https://salmon-heron-pnacfcji.ws-us23.gitpod.io/
-* Review top of Backlog to see where we left off / what's next: https://docs.google.com/document/d/1x7Q7gj5T2reQHIb8eQARVer2ygMMT3j9ifAESlMUuVI/)
-* Be mindful of 30 min. Gitpod timeout: 
+* **Review top of Backlog** to see where we left off / what's next: https://docs.google.com/document/d/1x7Q7gj5T2reQHIb8eQARVer2ygMMT3j9ifAESlMUuVI/)
+* **Be mindful of 30 min. Gitpod timeout!!!!!!!!**: 
   * Refresh/wake it up before/after retros/breaksGitpod timeouts (slowed us down a lot). Tips:
   * If can't reload Gitpod workspace, close and reopen Firefox entirely
 
