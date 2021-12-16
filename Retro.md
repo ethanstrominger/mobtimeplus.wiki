@@ -5,6 +5,21 @@ Longstanding Issues (MOVE THIS TO TO-DO):
 
 12/16/2021:
 
+Retro 2:
+
+Ethan:
+* Feel: 
+* Liked: 
+* Improve: 
+
+Joel:
+* Feel: 
+* Liked: 
+* Improve: 
+
+
+Retro 1
+
 Ethan:
 * Feel: Hungry (need food)
 * Liked: Simple to make code change. Having environment instructions on hand (made things faster, less struggle).
@@ -63,7 +78,15 @@ Joel:
 ---
 
 Template:
+
+Retro _:
+
+Ethan:
 * Feel: 
 * Liked: 
 * Improve: 
 
+Joel:
+* Feel: 
+* Liked: 
+* Improve: 
