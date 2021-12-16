@@ -5,7 +5,9 @@
   * yarn launch
   * Use timer: https://3000-tan-barracuda-x6bvy6pi.ws-us23.gitpod.io/arrested-egg
 * **Ethan**: Prepare Development Gitpod Workspace: 
-  * Open Ethan's shared gitpod workspace (https://salmon-heron-pnacfcji.ws-us23.gitpod.io/)
+  * Open Ethan's shared gitpod workspace: https://salmon-heron-pnacfcji.ws-us23.gitpod.io/
+* **Joel**:   
+  * Open Ethan's shared gitpod workspace (only after he's opened it): https://salmon-heron-pnacfcji.ws-us23.gitpod.io/
 * Review top of Backlog to see where we left off / what's next (https://docs.google.com/document/d/1x7Q7gj5T2reQHIb8eQARVer2ygMMT3j9ifAESlMUuVI/)
 
 # At End of Session
