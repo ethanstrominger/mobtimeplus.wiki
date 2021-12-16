@@ -11,3 +11,6 @@
 # At End of Session
 
 * Note branch and where we left off at top of Backlog (https://docs.google.com/document/d/1x7Q7gj5T2reQHIb8eQARVer2ygMMT3j9ifAESlMUuVI/)
+* To Do:
+  * Discuss schedule (e.g., do AM & PM same day sessions)
+  * Change invitation (calendar) to start at 9:40 instead of 9:30
