@@ -8,14 +8,17 @@ Longstanding Issues (MOVE THIS TO TO-DO):
 Retro 2:
 
 Ethan:
-* Feel: 
-* Liked: 
+* Feel: Frustated & hungry
+* Liked: Getting to UI
 * Improve: 
 
 Joel:
 * Feel: 
-* Liked: 
+* Liked: Closed and reopened Firefox entirely to get Gitpod working again
 * Improve: 
+  * Gitpod timeouts (slowed us down a lot). Tips:
+    * Closed and reopened Firefox entirely to get Gitpod working again
+    * Look into why timed out so quickly this time 
 
 
 Retro 1
