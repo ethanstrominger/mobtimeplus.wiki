@@ -3,6 +3,19 @@ Longstanding Issues (MOVE THIS TO TO-DO):
   * Potential Solution: Longer sessions and not as many (to improve flow/efficient start up)? Possibly 2 hrs. in AM and 2 in PM some days.
 ---
 
+12/16/2021:
+
+Ethan:
+* Feel: Hungry (need food)
+* Liked: Simple to make code change. Having environment instructions on hand (made things faster, less struggle).
+* Improve: 
+  * Add instructions for creating feature branches or checking out existing branches.
+
+Joel:
+* Feel: Good.
+* Liked: Flow of looking at backlog and getting to work quickly. Easier to code now and make progress.
+* Improve: Move retro to Google Docs (wiki doesn't autosave and has a small edit box - plus not WYSIWYG)
+
 Retrospectives by Date:
 
 12/14/2021:
