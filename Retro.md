@@ -18,8 +18,7 @@ Joel:
 * Improve: 
   * Gitpod timeouts (slowed us down a lot). Tips:
     * Closed and reopened Firefox entirely to get Gitpod working again
-    * Look into why timed out so quickly this time 
-
+    * Be mindful of 30 min. timeout: Refresh/wake it up before/after retros/breaks
 
 Retro 1
 
